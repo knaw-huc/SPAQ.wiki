@@ -19,12 +19,12 @@ Maybe extend this example and enhance it with push to the server. Options for di
 
 ## What do we need in our script.
 
-    obtain access to the hardware of the audience (mediastream api->mediadevices->getUserMedia)
-    record a stream in the browser (mediaRecorder api)
-    make it an object after recording (Blob api)
-    give visual feedback to the user (Canvas api)
-    give an option to delete the file/blob  (js)
-    give an option to store the file somewhere (Fetch api)
+- obtain access to the hardware of the audience (mediastream api->mediadevices->getUserMedia)
+- record a stream in the browser (mediaRecorder api)
+make it an object after recording (Blob api)
+give visual feedback to the user (Canvas api)
+give an option to delete the file/blob  (js)
+give an option to store the file somewhere (Fetch api)
 
 Obtain access to the hardware of the audience: mediaStream
 
