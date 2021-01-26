@@ -1,4 +1,4 @@
-Welcome to the SPAQ wiki!
+## Welcome to the SPAQ wiki!
 
 What exists:  Survey tool to obtain textual representations of examples of oral language use (Lime Survey) as an example, some mobile apps for EL speech data  acquisition.
 
