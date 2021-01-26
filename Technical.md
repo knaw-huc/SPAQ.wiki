@@ -13,20 +13,24 @@ After analysis of two existing native (java-)scripts.
 
 The web-dicataphone is also used on: https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API/Using_the_MediaStream_Recording_API
 
-as a Tutorial example. And it contains already lot of our demands. Visual feedback of the soundwave, possibility to delete a recorded sound.
-Maybe extend this example and enhance it with push to the server. Options for different soundfiles.
+as a Tutorial example. **And it contains already a lot of our demands.** Visual feedback of the soundwave, possibility to delete a recorded sound.
+
+
+
+Maybe extend this example and enhance it with push to the server. 
+Options for different soundfiles.
 
 
 ## What do we need in our script.
 
 - obtain access to the hardware of the audience (mediastream api->mediadevices->getUserMedia)
 - record a stream in the browser (mediaRecorder api)
-make it an object after recording (Blob api)
-give visual feedback to the user (Canvas api)
-give an option to delete the file/blob  (js)
-give an option to store the file somewhere (Fetch api)
+- make it an object after recording (Blob api)
+- give visual feedback to the user (Canvas api)
+- give an option to delete the file/blob  (js)
+- give an option to store the file somewhere (Fetch api)
 
-Obtain access to the hardware of the audience: mediaStream
+## Obtain access to the hardware of the audience: mediaStream
 
 From the MediaStream API I need the MediaDevices Interface.
 
@@ -42,32 +46,34 @@ https://developer.mozilla.org/en-US/docs/Web/API/MediaStream_Recording_API
 https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder
 Make it an object after recording: Blob
 
-Binary Large Object:
+## Binary Large Object:
 
-The Blob object represents a blob, which is a file-like object of immutable, raw data; they can be read as text or binary data, or converted into a ReadableStream so its methods can be used for processing the data.
+The **Blob** object represents a blob, which is a file-like object of immutable, raw data; they can be read as text or binary data, or converted into a ReadableStream so its methods can be used for processing the data.
 
 https://developer.mozilla.org/en-US/docs/Web/API/Blob
 
 More readable description:
 
-Blob means “Binary Large Object” and it’s an opaque representation of a chunk of bytes.
+**Blob** means “Binary Large Object” and it’s an opaque representation of a chunk of bytes.
 
 https://medium.com/javascript-in-plain-english/javascript-blob-why-is-it-useful-20c372dfca00
 
 
-Give visual feedback to the user: Canvas
+## Give visual feedback to the user: Canvas
 
 https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API
 
 
-Give an option to delete the file/blob:   js
+## Give an option to delete the file/blob:   js
 
 Good documentation and description of potential problems
 
 https://javascript.info/blob
 
 https://stackoverflow.com/questions/22899333/delete-javascript-blobs
-Give an option to store the file somewhere: Fetch
+
+
+## Give an option to store the file somewhere: Fetch
 
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API
 
