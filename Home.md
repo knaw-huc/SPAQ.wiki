@@ -14,4 +14,15 @@ We need:
 
 Linguists studying language variation currently use surveys to obtain written examples of language use. Having the speech signal available would greatly enhance their possibilities for comparison and analysis.
 
+## 
+
+[Problems to solve](Problems-to-solve.md)
+
+[Browser investigations](Browsers.md)
+
+[Technical background](Technical.md)
+
+
+
+
 
