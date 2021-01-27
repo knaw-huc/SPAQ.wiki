@@ -18,7 +18,7 @@ Linguists studying language variation currently use surveys to obtain written ex
 
 [Problems to solve](https://github.com/knaw-huc/SPAQ/wiki/Problems-to-solve)
 
-[Browser investigations](Browsers.md)
+[Browser investigations](https://github.com/knaw-huc/SPAQ/wiki/Browsers)
 
 [Technical background](Technical.md)
 
