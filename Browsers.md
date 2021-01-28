@@ -92,10 +92,10 @@ This result supports the notion that the browsers to choose, for this experiment
 Chrome, Safari, FireFox and Edge. Safari will be unfortunatedly the most difficult to support.
 My Current Browsers
 
-    - Chrome Version 86.0.4240.80 (Official Build) (x86_64)
-    - FireFox 81.2
-    - Safari 14.0
-    - Edge (to obtain via https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
+- Chrome Version 86.0.4240.80 (Official Build) (x86_64)
+- FireFox 81.2
+- Safari 14.0
+- Edge (to obtain via https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
 
 
 **Microsoft Browsers**
