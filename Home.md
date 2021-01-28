@@ -22,6 +22,6 @@ Linguists studying language variation currently use surveys to obtain written ex
 
 [Technical background](https://github.com/knaw-huc/SPAQ/wiki/Technical)
 
-[non authoritative list of resources](https://github.com/knaw-huc/SPAQ/wiki/Useful-resources)
+[Non authoritative list of resources](https://github.com/knaw-huc/SPAQ/wiki/Useful-resources)
 
 
