@@ -10,7 +10,7 @@ We need:
    - Infrastructure for managing the resulting data, providing semi-automatic curation, metadata generation and archiving.
 
 
-## Why important for CLARIAH (scientific impact):
+###  Why important for CLARIAH (scientific impact):
 
 Linguists studying language variation currently use surveys to obtain written examples of language use. Having the speech signal available would greatly enhance their possibilities for comparison and analysis.
 
