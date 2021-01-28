@@ -21,9 +21,9 @@ The only feasible solution  is to use a Polyfill, that will be unneccary when me
 
 ## Remarks
 
-Edge Chromium is also available for MacOS, Android,iOS and maybe Linux (https://www.omgubuntu.co.uk/2019/11/its-official-microsoft-edge-is-coming-to-linux)
-https://www.omgubuntu.co.uk/2019/11/its-official-microsoft-edge-is-coming-to-linux
-Chrome, Edge, FireFox on iOS use the WebKit engine (demand from Apple). 
+- Edge Chromium is also available for MacOS, Android,iOS and maybe Linux (https://www.omgubuntu.co.uk/2019/11/its-official-microsoft-edge-is-coming-to-linux)
+- https://www.omgubuntu.co.uk/2019/11/its-official-microsoft-edge-is-coming-to-linux
+- Chrome, Edge, FireFox on iOS use the WebKit engine (demand from Apple). 
 
 
 ## Make usable recordings
