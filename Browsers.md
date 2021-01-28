@@ -67,9 +67,8 @@ https://stackoverflow.com/questions/46546744/difference-between-chrome-for-ios-a
 "So chrome and even Firefox behaves fundamentally same as Safari on iOS. That's why https://caniuse.com shows just one support table (iOS Safari) for iOS. "
 
 They seemingly behave the same as Safari but they are more restricted
-
-    - they don't ask for permission to use a microphone or camera.
-    - they have no preferences in the general preferences that some apps have to grant access to camera and/or microphone.
+- they don't ask for permission to use a microphone or camera.
+- they have no preferences in the general preferences that some apps have to grant access to camera and/or microphone.
 
 That means people who are using Chrome, Edge, FireFox on iOS may assume they do have the same functionality, but they don't.
 They are in fact using a much more restricted version of Safari.
