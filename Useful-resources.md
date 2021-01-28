@@ -1,5 +1,3 @@
-## non authoritative list of resources
-
 ## Links
 
 the official standard(s)
