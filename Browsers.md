@@ -68,8 +68,8 @@ https://stackoverflow.com/questions/46546744/difference-between-chrome-for-ios-a
 
 They seemingly behave the same as Safari but they are more restricted
 
-    they don't ask for permission to use a microphone or camera.
-    they have no preferences in the general preferences that some apps have to grant access to camera and/or microphone.
+    - they don't ask for permission to use a microphone or camera.
+    - they have no preferences in the general preferences that some apps have to grant access to camera and/or microphone.
 
 That means people who are using Chrome, Edge, FireFox on iOS may assume they do have the same functionality, but they don't.
 They are in fact using a much more restricted version of Safari.
@@ -93,10 +93,10 @@ This result supports the notion that the browsers to choose, for this experiment
 Chrome, Safari, FireFox and Edge. Safari will be unfortunatedly the most difficult to support.
 My Current Browsers
 
-    Chrome Version 86.0.4240.80 (Official Build) (x86_64)
-    FireFox 81.2
-    Safari 14.0
-    Edge (to obtain via https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
+    - Chrome Version 86.0.4240.80 (Official Build) (x86_64)
+    - FireFox 81.2
+    - Safari 14.0
+    - Edge (to obtain via https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)
 
 
 **Microsoft Browsers**
@@ -121,7 +121,7 @@ Microsoft Edge Legacy  is the HTML-based browser launched with Windows 10 in Jul
 https://support.microsoft.com/en-us/microsoft-edge/what-s-the-difference-between-the-new-microsoft-edge-and-microsoft-edge-legacy-a01258e5-8c05-7bbb-bed2-c65bec0eb126
 
 
-With the new Chromium-based Edge, Microsoft has changed tactik for delivering its official browser by not shipping Edge with the operating system as it had done with Internet Explorer and Windows for the past two decades. Also, Chromium-based Edge is available for macOS, iOS, Android and Windows 7.
+With the new Chromium-based Edge, Microsoft has changed tactik for delivering its official browser by not shipping Edge with the operating system as it had done with Internet Explorer and Windows for the past two decades. Also, **Chromium-based Edge is available for macOS, iOS, Android and Windows 7.**
 
 **Edge Chromium**
 
@@ -133,7 +133,7 @@ The version that is not built on Chromium.
 EOL March 9, 2021.
 
 
-Internet Explorer 11
+## Internet Explorer 11
 
 MS supports Internet Explorer 11 for backward compatibilit 
 
@@ -145,7 +145,7 @@ from: https://en.wikipedia.org/wiki/Internet_Explorer_11
 
 On August 17, 2020, Microsoft published a timeline indicating that Microsoft Teams will stop supporting Internet Explorer 11 on November 30, 2020 whereas Microsoft 365 products will end Internet Explorer 11 support on August 17, 2021.[7] However, the browser itself will exist and receive security updates for as long as Windows 10 is supported.[8]
 
-# Can I use
+## Can I use
 
 Usefull aggregate site to find out which platforms support webaudio
 
@@ -160,11 +160,11 @@ Record audio on website that works on all browsers and ios. That is THE question
 https://stackoverflow.com/questions/48688820/record-audio-on-website-that-works-on-all-browsers-and-ios
 
 
-Playing audio is since 2010 no problem anymore if you use:
+**Playing audio** is since 2010 no problem anymore if you use:
 
 https://caniuse.com/?search=audio%20element
 
-We need that for feedback of your own recording.
+We need that for **feedback of your own recording.**
 
 
 
