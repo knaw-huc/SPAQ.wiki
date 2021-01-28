@@ -15,7 +15,7 @@ Only the chromium one does support mediarecorder (since version 79, jan 2020).
 
  - for Safari: the public has to activate Develop => Experimental Features => mediarecorder
  - use a Polyfill like https://github.com/ai/audio-recorder-polyfill
- - MS is is pushing out Edge Chromium via Windows Update to Windows 10 users
+ - MS is is **pushing** out Edge Chromium via Windows Update to Windows 10 users
 
 The only feasible solution  is to use a Polyfill, that will be unneccary when mediarecorder will change it's status from experimental to standard in Safari experimental features AND Edge Chromium has replaced Edge Legacy.
 
@@ -33,7 +33,7 @@ The only feasible solution  is to use a Polyfill, that will be unneccary when me
      - the presence of the recording device, or it's quality
      - the ability / skill  of the audience
      - the environment of the audience (in a station, on the train, background noise)
-     - the quality of the recording (making a good recording is work for specialists), volume and duration
+     - the quality of the recording (making a good recording is work for specialists), **volume and duration**
      - feedbackloops audio (do they need a headphone?)
      - the platform (mobile, desktop etc)
      - the browser
