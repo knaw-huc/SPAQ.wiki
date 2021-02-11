@@ -15,6 +15,12 @@ Chrome
 
 Todo: > versionnumbers
 
+
+## IMPORTANT SAFARI / WEBKIT NEWS
+https://webkit.org/blog/11353/mediarecorder-api/
+The mediarecorder API is probably close 
+Instead of adapting the latest workable code to make it fit for Safari, I think it saves time to develop for the latest browsers. So we can use the mediarecorder API instead of grunting through webaudio or using polyfills/shins
+
 ## General usage
 
 https://en.wikipedia.org/wiki/Usage_share_of_web_browsers
@@ -40,19 +46,18 @@ Safari (47%), Chrome (40%, AOSP(11%), Rest (2%)
 * Chrome needs to be supported, for all three platforms. 
 * Safari is big on Mobile and Tablet cause of the popularity of iPhones and iPads. (iOS platform)
 * Safari uses the WebKit engine
-* Edge, Chrome and FireFox are possible on iOS BUT
-* they use layout wrappers around the WebKit engine, demanded for inclusion in the AppleStore
+* Edge, Chrome and FireFox are possible on iOS BUT they use layout wrappers around the WebKit engine, demanded for inclusion in the AppleStore
 
-FireFox, Safari  and Edge are big enought to be supported.
+FireFox, Safari  and Edge are big enough to be supported.
 
 
 **The big problem is Safari / WebKit**
 
+
+
 But audio capture seems to work with this example:
 
 https://github.com/Blakesters/web_audio_recording_demonstration
-
-
 
 **Chrome, FireFox and Edge on iOS.**
 
