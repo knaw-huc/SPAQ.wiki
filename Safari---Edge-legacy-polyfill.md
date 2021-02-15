@@ -1,15 +1,4 @@
-https://stackoverflow.com/questions/51554910/ios-safari-javascript-audio-recording
 
-Investige this specific polyfill
-
-https://github.com/ai/audio-recorder-polyfill
-
-
-It's the most reccomended polyfill, it keeps popping up.
-
-I need WebPack probably. Investigate. Done that. It works.
-
-There is also adapter.js
 
 ## Apple WebKit is recently very active with WebAudio and mediarecorder support.
 
@@ -63,3 +52,16 @@ https://developer.apple.com/safari/technology-preview/release-notes/
 - Added support for BlobEvent.timecode
 - Fixed MediaRecorder .stop to not throw in Inactive state
 - Made sure to fire the correct set of events in case MediaRecorder stream has track changes
+
+https://stackoverflow.com/questions/51554910/ios-safari-javascript-audio-recording
+
+Investige this specific polyfill
+
+https://github.com/ai/audio-recorder-polyfill
+
+
+It's the most reccomended polyfill, it keeps popping up.
+
+I need WebPack probably. Investigate. Done that. It works.
+
+There is also adapter.js
