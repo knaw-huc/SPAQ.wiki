@@ -1,0 +1,2 @@
+- Motorola G3 with Android 6.0.6 (sec.patch 2017) Chrome:88.0.434.152
+- 
