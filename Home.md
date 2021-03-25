@@ -9,6 +9,10 @@ We need:
    - Surveys should be accessible via standard browser on desktop/laptop
    - Infrastructure for managing the resulting data, providing semi-automatic curation, metadata generation and archiving.
 
+### Presentations 
+
+[Powerpoint presentation Clariah TechDay March, 25th 2021](files/HuC-DI-SD-CLP-WP3-SPAQ.pdf "techday presentation ")
+
 
 ###  Why important for CLARIAH (scientific impact):
 
